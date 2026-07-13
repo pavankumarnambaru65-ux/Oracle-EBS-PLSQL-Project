@@ -1,10 +1,10 @@
-# Oracle EBS PLSQL Project
+# Oracle EBS PL/SQL Project
 
 ## 📌 Project Overview
 
-This project demonstrates the implementation of an Oracle EBS Procurement and Inventory Management System using Oracle SQL and PL/SQL.
+This project demonstrates an Oracle EBS Procurement and Inventory Management System built using Oracle SQL and PL/SQL.
 
-The project covers database design, data loading, business reporting, and PL/SQL programming concepts commonly used in enterprise Oracle applications.
+It includes database design, sample data generation, business SQL queries, views, procedures, functions, packages, triggers, and indexes.
 
 ---
 
@@ -57,13 +57,13 @@ Oracle-EBS-PLSQL-Project
 
 ---
 
-## ✨ Features Implemented
+## ✨ Features
 
 - Database Design
 - Primary Keys
 - Foreign Keys
 - Sequences
-- Sample Data Generation
+- Sample Data
 - Business SQL Queries
 - Views
 - Procedures
@@ -74,45 +74,38 @@ Oracle-EBS-PLSQL-Project
 
 ---
 
-## 📈 Business SQL Concepts
+## 📈 SQL Concepts Used
 
 - SELECT
-- WHERE
-- ORDER BY
+- JOINS
 - GROUP BY
 - HAVING
+- ORDER BY
 - Aggregate Functions
-- INNER JOIN
-- Multi Table JOIN
-- Sub Queries
+- Subqueries
 - Views
 
 ---
 
-## ⚙️ PL/SQL Concepts
+## ⚙️ PL/SQL Concepts Used
 
 - Procedures
 - Functions
-- Package
-- Trigger
+- Packages
+- Triggers
 - Exception Handling
-- Sequences
 
 ---
 
-## 📷 Project Screenshots
+## 📷 Screenshots
 
 ### Database Tables
 
 ![Database Tables](Screenshots/01_database_tables.png)
 
----
-
 ### Supplier Purchase Summary
 
 ![Supplier Purchase Summary](Screenshots/02_supplier_purchase_summary.png)
-
----
 
 ### Database Objects
 
@@ -120,24 +113,8 @@ Oracle-EBS-PLSQL-Project
 
 ---
 
-## 🚀 Future Enhancements
-
-- BULK COLLECT
-- FORALL
-- Dynamic SQL
-- MERGE Statement
-- Audit Logging
-- Scheduler Jobs
-- Performance Optimization
-
----
-
 ## 👨‍💻 Author
 
 **Pavan Kumar**
 
-Oracle SQL | PL/SQL | Data Analytics | Oracle EBS | Tableau | Power BI
-
----
-
-## ⭐ If you found this project useful, feel free to star this repository.
+Oracle SQL | PL/SQL | Oracle EBS | Tableau | Power BI | Data Analytics
